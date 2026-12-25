@@ -18,8 +18,8 @@ import Foundation
 /// module, so we pass JSON through (the worker + ReviewKit own the shape) and
 /// never decode comments here.
 enum ReviewBackend {
-    /// Same Worker the web talks to. Endpoints are public (no auth, CORS open).
-    static let base = "https://apollo-review-proxy.marconimpn.workers.dev"
+    /// Same server the web talks to. Endpoints are public (no auth, CORS open).
+    static let base = "https://review.srv2260551.hstgr.cloud"
 
     // ── Identidade ───────────────────────────────────────────────────────────
 
