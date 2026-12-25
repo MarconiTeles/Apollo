@@ -5,6 +5,19 @@
     <description>Atualizações OTA do Apollo</description>
     <language>pt-br</language>
     <item>
+      <title>Apollo 2.0.8</title>
+      <pubDate>Fri, 25 Dec 2026 22:59:07 +0000</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>2.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[As revisões de vídeo passam a usar o servidor novo da casa. Nada muda na tela.]]></description>
+      <enclosure
+        url="https://github.com/MarconiTeles/Apollo/releases/download/v2.0.8/Apollo-2.0.8.zip"
+        sparkle:edSignature="MNO2XA2BHLiXA7OFvgqjUrwbh3QbkigSvQahd7GQshxDjO1UhYt1LI0FBb+OiUgAUkScsDdOzfm5RCrAdjkFCg=="
+        length="54251022"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Apollo 2.0.7</title>
       <pubDate>Mon, 09 Nov 2026 15:05:44 +0000</pubDate>
       <sparkle:version>107</sparkle:version>
